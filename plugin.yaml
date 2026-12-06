@@ -1,0 +1,11 @@
+name: lowrefusal-provider
+kind: model-provider
+version: 1.0.0
+description: LowRefusal inference API for Hermes Agent with DeepSeek and GLM.
+author: LowRefusal
+requires_hermes: ">=0.21.6"
+requires_env:
+  - name: LOWREFUSAL_API_KEY
+    description: A LowRefusal API key
+    url: https://lowrefusal.com/dashboard/keys
+    secret: true
